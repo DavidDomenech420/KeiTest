@@ -1,0 +1,107 @@
+:root {
+  --bg: #f4f7fb;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --primary: #2563eb;
+  --success: #16a34a;
+  --danger: #dc2626;
+  --warning: #d97706;
+}
+
+body {
+  background: linear-gradient(180deg, #f8fbff 0%, var(--bg) 100%) !important;
+  font-family: "Segoe UI", "Inter", Arial, sans-serif !important;
+  color: var(--text) !important;
+  padding: 20px;
+}
+
+h1 {
+  color: #0f172a !important;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+h2, h3, p, a {
+  color: var(--text) !important;
+}
+
+#results-table {
+  background: var(--card);
+  border: 1px solid var(--border) !important;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.08);
+}
+
+#results-table thead th {
+  background: #eef4ff;
+  color: #0f172a !important;
+  font-weight: 600;
+  border-color: #d8e4ff !important;
+}
+
+#results-table td {
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
+
+#results-table tr:hover td {
+  background: #f8fbff;
+  transition: background 0.18s ease;
+}
+
+span.passed, .passed .col-result {
+  color: var(--success) !important;
+  font-weight: 700;
+}
+
+span.failed, .failed .col-result,
+span.error, .error .col-result {
+  color: var(--danger) !important;
+  font-weight: 700;
+}
+
+span.skipped, .skipped .col-result {
+  color: var(--warning) !important;
+  font-weight: 700;
+}
+
+.logwrapper {
+  background: #0f172a !important;
+  border: 1px solid #1e293b !important;
+  border-radius: 10px;
+  max-height: 340px !important;
+}
+
+.logwrapper .log {
+  color: #e2e8f0 !important;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.logwrapper .logexpander {
+  background: #1e293b !important;
+  color: #e2e8f0 !important;
+  border: 1px solid #334155 !important;
+  border-radius: 8px !important;
+}
+
+.logwrapper .logexpander:hover {
+  background: #334155 !important;
+}
+
+.extra {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+/* Oculta completamente la seccion Environment */
+#environment,
+#environment-header {
+  display: none !important;
+}
